@@ -1,0 +1,68 @@
+name: Bug report / 报告 Bug
+description: Report a reproducible bug. / 报告一个可复现的 bug。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug report.
+        感谢花时间提交 bug 报告。
+
+        Please **redact any secrets** (`.env` values, cookies, API keys) before posting.
+        提交前请**脱敏**所有密钥（`.env` 值、cookies、API key）。
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary / 概述
+      description: One- or two-sentence description of the bug. / 用一两句话描述这个 bug。
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      description: Exact commands, inputs, and expected vs actual behavior. / 完整命令、输入，以及预期 vs 实际行为。
+      placeholder: |
+        1. Run `python -m src.main ...`
+        2. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / 日志
+      description: Relevant log output (with secrets redacted). / 相关日志（脱敏后）。
+      render: shell
+
+  - type: input
+    id: python
+    attributes:
+      label: Python version / Python 版本
+      placeholder: "3.12.3"
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: OS / 操作系统
+      placeholder: "macOS 14.5 / Ubuntu 22.04 / ..."
+    validations:
+      required: true
+
+  - type: input
+    id: commit
+    attributes:
+      label: Commit / 提交版本
+      description: Output of `git rev-parse --short HEAD`. / `git rev-parse --short HEAD` 的输出。
+      placeholder: "abc1234"
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else / 其它信息
+      description: Screenshots, related issues, suspected root cause, etc. / 截图、相关 issue、怀疑的根因等。

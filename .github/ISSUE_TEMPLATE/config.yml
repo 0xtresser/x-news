@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability / 安全漏洞
+    url: https://github.com/security/advisories
+    about: Please report security issues privately, not via public issues. / 请通过私下渠道报告安全问题，不要开公开 issue。

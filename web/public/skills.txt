@@ -1,0 +1,7 @@
+# X-News
+> A local X/Twitter monitoring dashboard that exposes structured feeds for dashboard stats, tweets, events, and KOL evaluations.
+
+This site publishes a read-only Web Skills Protocol entrypoint for agents. Use the documented API instead of scraping page HTML.
+
+## Skills
+- [X-News Feed API](/skills/x-news-feed/SKILL.md): Read dashboard stats, tweets, events, and KOL data from the site API with supported filters.

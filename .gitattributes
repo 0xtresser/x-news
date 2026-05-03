@@ -1,0 +1,24 @@
+# Normalize line endings on checkout/checkin
+* text=auto eol=lf
+
+# Treat as binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.ico   binary
+*.svg   text
+*.woff  binary
+*.woff2 binary
+*.ttf   binary
+*.otf   binary
+*.pdf   binary
+*.docx  binary
+*.xlsx  binary
+*.zip   binary
+*.gz    binary
+
+# Linguist hints — keep web/dist out of stats (it shouldn't be committed anyway)
+web/dist/* linguist-generated=true
+*.min.js   linguist-generated=true

@@ -1,0 +1,29 @@
+# X-News core dependencies
+fastapi==0.135.1
+uvicorn[standard]==0.41.0
+sqlalchemy==2.0.48
+pydantic==2.12.5
+pydantic-settings==2.13.1
+python-dotenv==1.2.2
+
+# Twitter
+twikit @ git+https://github.com/d60/twikit.git
+
+# LLM
+openai==2.26.0
+httpx==0.28.1
+
+# Scheduler
+APScheduler==3.11.2
+
+# CLI & logging
+rich==14.3.3
+tqdm==4.67.3
+
+# HTML parsing (twikit dependency)
+beautifulsoup4==4.14.3
+lxml==6.0.2
+
+# Playwright (for Brave cookie extraction)
+# Uncomment if you need automatic cookie extraction:
+# playwright==1.52.0

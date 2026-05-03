@@ -1,0 +1,25 @@
+[project]
+name = "x-news"
+version = "0.3.0"
+description = "Twitter/X hotspot monitoring, AI analysis, and web dashboard"
+requires-python = ">=3.11"
+dependencies = [
+    "twikit @ git+https://github.com/d60/twikit.git",
+    "openai>=1.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.0.0",
+    "fastapi>=0.100.0",
+    "uvicorn[standard]>=0.20.0",
+    "sqlalchemy>=2.0.0",
+    "apscheduler>=3.10.0",
+    "httpx>=0.24.0",
+]
+
+[project.optional-dependencies]
+browser = ["playwright>=1.40.0"]
+
+[project.scripts]
+x-news = "src.main:cli_main"
+x-news-web = "src.api.app:app"
