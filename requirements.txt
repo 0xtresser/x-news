@@ -17,7 +17,7 @@ httpx==0.28.1
 APScheduler==3.11.2
 
 # CLI & logging
-rich==14.3.3
+rich==15.0.0
 tqdm==4.67.3
 
 # HTML parsing (twikit dependency)
