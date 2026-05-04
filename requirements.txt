@@ -22,7 +22,7 @@ tqdm==4.67.3
 
 # HTML parsing (twikit dependency)
 beautifulsoup4==4.14.3
-lxml==6.0.2
+lxml==6.1.0
 
 # Playwright (for Brave cookie extraction)
 # Uncomment if you need automatic cookie extraction:
